@@ -29,9 +29,7 @@ const dialogOpen = ref(false)
       <template #default>
         <p>{{ props.example.message }}</p>
       </template>
-      <template #footer>
-        API status: <strong>{{ props.health.status }}</strong>
-      </template>
+      <template #footer> API status: <strong>{{ props.health.status }}</strong> </template>
     </Card>
     <Card title="Composable UI">
       Props define meaningful variants; slots compose content and structure without duplicating
