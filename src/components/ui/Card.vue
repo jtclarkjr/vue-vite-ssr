@@ -11,9 +11,7 @@ withDefaults(
 <template>
   <article class="ui-card" :class="`ui-card--${variant}`">
     <header v-if="title || $slots.header" class="ui-card__header">
-      <slot name="header"
-        ><h2>{{ title }}</h2></slot
-      >
+      <slot name="header"><h2>{{ title }}</h2></slot>
     </header>
     <div class="ui-card__body"><slot /></div>
     <footer v-if="$slots.footer" class="ui-card__footer"><slot name="footer" /></footer>

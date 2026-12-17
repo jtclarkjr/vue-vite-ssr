@@ -25,7 +25,10 @@ const server = createHttpServer((request, response) => {
   void (async () => {
     const webRequest = await toWebRequest(request)
     const apiResponse = await handleApiRequest(webRequest)
-    if (apiResponse) return writeWebResponse(apiResponse, response)
+    if (apiResponse) {
+      await writeWebResponse(apiResponse, response)
+      return
+    }
 
     vite.middlewares(request, response, () => {
       void (async () => {

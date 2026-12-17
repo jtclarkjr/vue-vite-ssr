@@ -113,7 +113,7 @@ export default defineConfig({
     ],
   },
   plugins: lazyPlugins(() => [
-    VueDevTools(),
+    !process.env.VITEST && VueDevTools(),
     VueRouter({
       routesFolder: 'src/pages',
       dts: 'src/typed-router.d.ts',
